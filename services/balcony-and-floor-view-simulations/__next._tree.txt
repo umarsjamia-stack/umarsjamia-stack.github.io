@@ -1,5 +1,5 @@
-:HL["/_next/static/css/27a2d0ab614ae0a1.css","style"]
+:HL["/_next/static/css/8131bcad5aaa81f7.css","style"]
 :HL["/layout.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"c","k":"services/balcony-and-floor-view-simulations","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":96,"c":"$Q2"}]]
-0:{"b":"3YfHSGm7qvfF99BQ3vI0y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"AFOqixeGEF1peHuSapQh8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
