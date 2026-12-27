@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"static/chunks/175-603643ea5be9883d.js"
+3:"static/chunks/86-0e7f504ca549f2f4.js"
+4:"static/chunks/app/%5B...path%5D/page-c1e57e72ebcd248d.js"
+5:I[86,["175","$2","86","$3","180","$4"],"Header"]
+6:I[9630,[],""]
+7:I[1380,[],""]
+e:I[5587,["175","$2","86","$3","180","$4"],""]
+f:I[86,["175","$2","86","$3","180","$4"],"Footer"]
+10:I[887,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[887,[],"$14"]
+16:"MetadataBoundary"
+17:I[887,[],"$16"]
+18:I[214,[],"IconMark"]
+:HL["/_next/static/css/e1e4e0adffb20ad4.css","style"]
+:HL["/overview.webp","image"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","main",null,{"children":[["$","small",null,{"children":["ArchVista Labs"," / ","Delhi NCR, India"]}],["$","h1",null,{"children":"Website Integration"}],[["$","img",null,{"className":"banner ","alt":"Fictional residential design study","src":"/overview.webp"}],[["$","h3",null,{"children":"The challenge"}],["$","p",null,{"children":"A separate download interrupts property discovery."}],["$","h3",null,{"children":"Our approach"}],["$","p",null,{"children":"Deliver an embedded or hosted viewer coordinated with your web team."}],["$","p",null,{"children":"Responsive layout · Direct links · Browser fallbacks"}],["$","$Le",null,{"className":"cta","href":"/contact?service=website-integration","children":"Prepare a project brief ↗"}]],["$","h3",null,{"children":["Example experience · ","Aurelia Residences"]}],["$","$Le",null,{"className":"outline","href":"/experiences?start=master","children":"View live demonstration ↗"}]]]}],["$","$Lf",null,{}]],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"path","t":"c","k":"services/website-integration","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e1e4e0adffb20ad4.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"children":[["$","small",null,{"children":"404"}],["$","h1",null,{"children":"Page not found."}],["$","a",null,{"className":"cta","href":"/","children":"Return home"}]]}],[]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Website Integration | ArchVista Labs"}],["$","meta","1",{"name":"description","content":"Deliver an embedded or hosted viewer coordinated with your web team."}],["$","meta","2",{"property":"og:title","content":"Website Integration | ArchVista Labs"}],["$","meta","3",{"property":"og:description","content":"Deliver an embedded or hosted viewer coordinated with your web team."}],["$","meta","4",{"property":"og:site_name","content":"ArchVista Labs"}],["$","meta","5",{"property":"og:image","content":"https://umarsjamia-stack.github.io/estate.webp"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Website Integration | ArchVista Labs"}],["$","meta","8",{"name":"twitter:description","content":"Deliver an embedded or hosted viewer coordinated with your web team."}],["$","meta","9",{"name":"twitter:image","content":"https://umarsjamia-stack.github.io/estate.webp"}],["$","link","10",{"rel":"icon","href":"/mark.svg"}],["$","$L18","11",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"XhSti91KauwO_R_07vu7u"}
+12:null
+9:300
+1a:true
+9:C
+b:"$undefined"
+8:"$undefined"
+19:"$undefined"
+13:"$undefined"

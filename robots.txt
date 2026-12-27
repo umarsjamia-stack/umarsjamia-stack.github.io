@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://umarsjamia-stack.github.io/sitemap.xml
